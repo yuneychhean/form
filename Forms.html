@@ -1,0 +1,219 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .container{
+            display: grid;
+            grid-template-rows: 0.7fr 4fr 0.5fr;
+            margin: 3em;
+            border: 10px solid #0C2B4E;
+            border-radius: 5px;
+        }
+        .header{
+            background-color: #1D546C;
+            color: #F4F4F4;
+            font-size: 40px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border: 2px solid #1A3D64;
+        }
+         .footer{
+            background-color: #1D546C;
+            color: #F4F4F4;
+            font-size: 20px;
+            display: flex;
+            justify-content: flex-end;
+            align-items: center;
+            border: 2px solid #1A3D64;
+         }
+        .main{
+            background-color: #F4F4F4;
+            display: grid;
+            grid-template-rows: 1fr 1fr 4fr 2fr;
+            padding: 2em;
+            gap: 15px;
+        }
+        
+        .create{
+            background-color:rgb(216, 93, 5);
+            display: flex;
+            justify-content:center;
+            align-items: center;
+            padding: 5px;
+            border: 2px solid ;
+            border-radius: 5px;
+            margin: 1rem;
+            margin-right: 2em;
+            width: 4em ;
+        }
+        .item1  {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 10px;
+        }
+        .text1, .text2 ,.text3 ,.text4 , .Source , .Income , .age ,.file{
+            display: grid;
+            grid-template-rows: 1fr 1fr;
+            margin-right: 5px;
+        }
+        .text5{
+            display: grid;
+            grid-template-rows: 0.5fr 1fr;
+        }
+        
+        .box{
+            color: #1A3D64;
+        }
+        input , select{
+            border-radius: 3px;
+            border: 2px solid white;
+        }
+        input :hover{
+            background-color: #0C2B4E;
+        
+        }
+         .item2{
+            display: grid;
+            grid-template-rows: 1fr 1fr;
+         }
+         .item3{
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            grid-template-rows: repeat(4, 1fr);
+            gap: 10px;
+         }
+         .gender1{
+            display: flex;
+            align-items: center;
+            gap: 5px;
+         }
+         .Hobbies{
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+         }
+         .rangebox{
+            display: grid;
+            grid-template-columns: 5fr 1fr;
+            gap: 10px;
+            align-items: center;
+         }
+         .values{
+            background-color:rgb(216, 93, 5);
+            border: 2px solid ;
+            border-radius: 5px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .bio_box{
+            border: 2px solid darkcyan;
+            border-radius: 3px;
+            height: 90%;
+        }
+        @media (min-width: 800px){
+            .contanier{
+                width: 70%;
+                margin: auto;
+                margin-top: 5em;
+            }
+        }
+    </style>
+</head>
+<body>
+    <Div  class="container">
+        <div class="header"> Create Account</div>
+        <div class="main">
+            <div class="item1 box">
+                <div class="text1">
+                <label for="Firstname"> First name*</label>
+                <input type="text" placeholder="Enter your First name">
+                </div>
+                <div class="text2">
+                    <label for="Lastname">Last Name </label>
+                    <input type="text" placeholder="Enter your Last name">
+                </div>
+            </div>
+            <div class="item2  box">
+                <label for="Email"> Email</label>
+                <input type="text" placeholder="Enter your email">
+            </div>
+            <div class="item3 box">
+                <div class="text3">
+                    <label for="password">Password*</label>
+                    <input type="password" placeholder="Enter your password" required>
+                </div>
+                <div class="text4">
+                    <label for="Cpassword"> Confirm Password*</label>
+                    <input type="password" placeholder="Enter your password" required>
+                </div>
+                <div class="text5">
+                    <div><label for="Gender"> Gender </label></div>
+                    <div class="gender">
+                        <div class="gender1">
+                            <input type="radio">
+                            <label for="male"> male </label>
+                        </div>
+                        <div class="gender1">
+                            <input type="radio">
+                            <label for="male"> female </label>
+                        </div>
+                    </div>
+                </div>
+                <div class="text6">
+                    <div><label for="Gender"> Hobbies </label></div>
+                    <div class="Hobbies">
+                        <div class="gender1">
+                            <input type="checkbox">
+                            <label for="male"> Music </label>
+                        </div>
+                        <div class="gender1">
+                            <input type="checkbox">
+                            <label for="checkbox"> Sports </label>
+                        </div>
+                        <div class="gender1">
+                            <input type="checkbox">
+                            <label for="Travel"> Travel</label>
+                        </div>
+                        <div class="gender1">
+                            <input type="checkbox">
+                            <label for="Movies"> Movies </label>
+                        </div>
+                    </div>
+                </div>
+                <div class="Source"> 
+                    <label for="Source"> Source of Income</label>
+                    <select name="position" id="position">
+                        <option value="employed">Employed</option>
+                    </select>
+                </div>
+                <div class="Income"> 
+                    <label for="Income"> Income</label>
+                    <div class="rangebox">
+                        <input  class="values" type="range">
+                        <div class="values">20k</div>
+                    </div>
+                </div>
+                <div class="file">
+                    <label for="profile">Upload Profile Picture</label>
+                    <input type="file">
+                </div>
+                <div class="Age">
+                    <label for="Age">Age</label>
+                    <input type="number">
+                </div>
+            </div>
+            <div class="item4 box">Bio
+                <div class="bio_box"></div>
+            </div>
+        </div>
+        <div class="footer"> 
+            <div class="create">
+                create
+            </div>
+        </div>
+    </Div>
+</body>
+</html>
